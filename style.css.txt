@@ -1,0 +1,222 @@
+/* Estilos Gerais */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    background-color: #f8f8f8;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+/* Cores Principais */
+:root {
+    --verde-esmeralda: #007f5f; /* Cor principal, grama */
+    --verde-escuro: #004d3d; /* Cor escura para cabeçalho */
+    --laranja-cta: #ff7f00; /* Cor para Call to Action (CTA) */
+}
+
+/* Cabeçalho */
+header {
+    background-color: var(--verde-escuro);
+    color: white;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.5em;
+    float: left;
+}
+
+header nav {
+    float: right;
+}
+
+header nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+header nav ul li {
+    display: inline;
+    margin-left: 20px;
+}
+
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+/* Hero Section */
+.hero {
+    background: url('fundo-grama.jpg') no-repeat center center/cover; /* Substitua por uma imagem de alta qualidade da sua grama! */
+    color: white;
+    text-align: center;
+    padding: 150px 0;
+}
+
+.hero-content {
+    background-color: rgba(0, 0, 0, 0.5); /* Fundo semi-transparente para o texto */
+    padding: 30px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+.hero h2 {
+    font-size: 3em;
+    margin-top: 0;
+}
+
+.btn-cta {
+    display: inline-block;
+    background-color: var(--laranja-cta);
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 5px;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+}
+
+.btn-cta:hover {
+    background-color: #cc6600;
+}
+
+/* Seções de Conteúdo */
+section {
+    padding: 60px 0;
+    text-align: center;
+}
+
+section h3 {
+    color: var(--verde-esmeralda);
+    font-size: 2em;
+    margin-bottom: 40px;
+}
+
+/* Benefícios Cards */
+.beneficios {
+    background-color: white;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.card {
+    flex: 1;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.card img {
+    width: 60px; /* Adapte para seus ícones */
+    margin-bottom: 15px;
+}
+
+/* Produtos e Cuidados */
+.produtos, .cuidados {
+    background-color: #f0fff0;
+}
+
+.produto-detalhe {
+    text-align: left;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.8;
+}
+
+.aviso-sol {
+    color: red;
+    font-weight: 700;
+    margin-top: 20px;
+}
+
+.cuidados ul {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.cuidados li {
+    background: url('check.png') no-repeat left center; /* Adicione um ícone de check */
+    padding-left: 30px;
+    margin-bottom: 15px;
+}
+
+/* Orçamento/Formulário */
+.orcamento {
+    background-color: var(--verde-escuro);
+    color: white;
+}
+
+.orcamento form {
+    max-width: 500px;
+    margin: 30px auto 0;
+    text-align: left;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+}
+
+.orcamento label {
+    display: block;
+    margin-top: 15px;
+    font-weight: 700;
+}
+
+.orcamento input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: none;
+    border-radius: 5px;
+    box-sizing: border-box; /* Inclui padding e border na largura total */
+}
+
+.btn-submit {
+    width: 100%;
+    background-color: var(--laranja-cta);
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 25px;
+    transition: background-color 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: #cc6600;
+}
+
+/* Rodapé */
+footer {
+    background-color: #222;
+    color: #ccc;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9em;
+}
+
+/* Limpeza de Floats (Importante para o Header) */
+.container::after {
+    content: "";
+    display: table;
+    clear: both;
+}

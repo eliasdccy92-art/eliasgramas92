@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sua Marca - Grama Esmeralda de Qualidade Superior</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>SUA MARCA DE GRAMA</h1>
+            <nav>
+                <ul>
+                    <li><a href="#produtos">Produtos</a></li>
+                    <li><a href="#beneficios">Vantagens</a></li>
+                    <li><a href="#cuidados">Cuidados</a></li>
+                    <li><a href="#orcamento">Orçamento</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>GRAMA ESMERALDA: O Gramado Perfeito Começa Aqui!</h2>
+                <p>Qualidade, resistência e o verde vibrante que o seu projeto merece. Compre direto do produtor com o melhor custo-benefício do mercado.</p>
+                <a href="#orcamento" class="btn-cta">CALCULE SEU FRETE E PEÇA SEU ORÇAMENTO</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="beneficios" class="beneficios">
+        <div class="container">
+            <h3>Por Que Escolher Nossa Grama Esmeralda?</h3>
+            <div class="cards">
+                <div class="card">
+                    <img src="icone-resistencia.png" alt="Ícone Resistência">
+                    <h4>Alta Resistência</h4>
+                    <p>Ótima tolerância ao pisoteio e pragas, ideal para jardins, playgrounds e áreas de lazer.</p>
+                </div>
+                <div class="card">
+                    <img src="icone-manutencao.png" alt="Ícone Manutenção">
+                    <h4>Baixa Manutenção</h4>
+                    <p>Crescimento lento, exigindo podas menos frequentes (a cada 20-40 dias).</p>
+                </div>
+                <div class="card">
+                    <img src="icone-custo.png" alt="Ícone Custo">
+                    <h4>Melhor Custo/Benefício</h4>
+                    <p>A grama mais vendida no Brasil, unindo beleza, durabilidade e preço justo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="produtos" class="produtos">
+        <div class="container">
+            <h3>Nosso Produto</h3>
+            <div class="produto-detalhe">
+                <p><strong>Nome Científico:</strong> <em>Zoysia Japônica</em></p>
+                <p><strong>Cor:</strong> Verde Esmeralda Vibrante</p>
+                <p><strong>Aplicação:</strong> Jardins residenciais, áreas públicas, campos de golfe, taludes e controle de erosão.</p>
+                <p><strong>Formato de Venda:</strong> Tapetes paletizados medindo $\text{0.40m x 0.625m}$ ($\text{0.25 m}^2$), pesando $\approx 20 \text{kg}/\text{m}^2$.</p>
+                <p class="aviso-sol"><strong>ATENÇÃO:</strong> Necessita de sol pleno para se desenvolver de forma densa e saudável.</p>
+            </div>
+        </div>
+    </section>
+    
+    <section id="cuidados" class="cuidados">
+        <div class="container">
+            <h3>Guia Rápido de Plantio e Cuidados</h3>
+            <ul>
+                <li><strong>Preparo:</strong> Limpe o terreno (retire entulhos, pragas e ervas daninhas) e regularize o solo.</li>
+                <li><strong>Plantio:</strong> Estenda os tapetes alinhados e compacte bem o solo após a instalação.</li>
+                <li><strong>Irrigação:</strong> Mantenha o gramado úmido nos primeiros $\approx30$ dias (irrigação diária é essencial para o enraizamento).</li>
+                <li><strong>Poda:</strong> Mantenha a altura entre $3 \text{cm}$ e $5 \text{cm}$.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="orcamento" class="orcamento">
+        <div class="container">
+            <h3>Solicite Seu Orçamento Sem Compromisso!</h3>
+            <p>Preencha os dados para que possamos calcular o melhor preço e custo de frete (devido ao peso da grama) para sua região.</p>
+            <form action="#" method="POST">
+                <label for="nome">Nome Completo:</label>
+                <input type="text" id="nome" name="nome" required>
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" required>
+                
+                <label for="telefone">Telefone / WhatsApp:</label>
+                <input type="tel" id="telefone" name="telefone" required>
+                
+                <label for="cep">CEP de Entrega (Crucial para o frete):</label>
+                <input type="text" id="cep" name="cep" required>
+                
+                <label for="m2">Área em $\text{m}^2$ Desejada:</label>
+                <input type="number" id="m2" name="m2" min="10" required>
+
+                <button type="submit" class="btn-submit">ENVIAR ORÇAMENTO</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Sua Marca de Grama. Todos os direitos reservados.</p>
+            <p>Entre em contato: (XX) XXXX-XXXX | vendas@suamarca.com.br</p>
+        </div>
+    </footer>
+
+</body>
+</html>
